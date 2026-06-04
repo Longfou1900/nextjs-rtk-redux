@@ -1,11 +1,9 @@
-import { Reducer } from './../../node_modules/redux/src/types/reducers';
 import { configureStore } from "@reduxjs/toolkit";
-import { count } from "console";
-import { countSlide } from "../features/countSlice/countSlide";
+import { countSlice } from "../features/countSlice/countSlide";
 
 export const makeStore = () => configureStore({
     reducer:{
-        count: countSlide.reducer
+        count: countSlice.reducer
     }
 })
 

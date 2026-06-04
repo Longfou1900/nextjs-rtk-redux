@@ -1,6 +1,7 @@
-import React from 'react'
-import { useDispatch } from 'react-redux'
+'use client'
+import { useDispatch } from 'react-redux';
 import { decrement, increment, resetValue } from '../features/countSlice/countSlide';
+import { Button } from './ui/button';
 
 export default function ButtonComponent() {
     const dispatch = useDispatch();
