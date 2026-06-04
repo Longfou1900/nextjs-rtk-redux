@@ -1,0 +1,15 @@
+1. install redux redux-toolkit
+2. set up store
+3. custom hooks
+4. create slice
+5. addToCartSlice
+++ middleware in rtk is concept of stored data action after performced
+
+
+npx shadcn@latest init --preset --template next     
+npx shadcn@latest add card
+npm install react-redux @reduxjs/toolkit
+
+
+
+
