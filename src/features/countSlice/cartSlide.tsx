@@ -38,11 +38,27 @@ export const cartSlice = createSlice({
         state.totalQuantity +=  1;
         state.totalAmount += newItem.price;
      }, 
-     removeFromCart: () => {
-       //write logic and add 
+     removeFromCart: (state, actions: PayloadAction<number>) => {
+       //write logic and add homework here
+       const id = actions.payload;
+       const existingItem = state.items.find(item => item.id = id);
+
+       if(existingItem){
+        state.totalAmount -= existingItem.price;
+        
+        state.totalQuantity -= 1;
+
+        if(existingItem.quantity === 1){
+          state.items = state.items.filter(item => item.id !== id);
+        } else {
+          existingItem.quantity -= 1;
+        }
+       }
+
      }
   }
 })
 
 export const { addToCart, removeFromCart } = cartSlice.actions;
 export default cartSlice.reducer;
+

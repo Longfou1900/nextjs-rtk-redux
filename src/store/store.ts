@@ -1,8 +1,10 @@
 import { configureStore } from "@reduxjs/toolkit";
 import { countSlice } from "../features/countSlice/countSlide";
+import { cartSlice } from "../features/countSlice/cartSlide";
 
 export const makeStore = () => configureStore({
     reducer:{
+        cart: cartSlice.reducer,
         count: countSlice.reducer
     }
 })
