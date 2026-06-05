@@ -71,8 +71,8 @@ export default function CartDashboard() {
             <p className="text-sm text-slate-400 py-8 text-center">Your cart is empty.</p>
           ) : (
             <div className="divide-y divide-slate-100 my-4 max-h-60 overflow-y-auto pr-1">
-              {items.map((item: any) => (
-                <div key={item.id} className="flex items-center justify-between py-3">
+              {items.map((item: any , index: number) => (
+                <div key={`${item.id}-${index}`} className="flex items-center justify-between py-3">
                   <div className="min-w-0 flex-1 pr-2">
                     <p className="text-sm font-medium text-slate-800 truncate">{item.name}</p>
                     <p className="text-xs text-slate-400">${item.price} each</p>

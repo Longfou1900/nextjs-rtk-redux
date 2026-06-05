@@ -26,7 +26,7 @@ export const cartSlice = createSlice({
   reducers:{
      addToCart: (state, actions: PayloadAction<CartItem>) => {
         const newItem = actions.payload;
-        const existingItem = state.items.find(item => item.id === newItem.id);
+        const existingItem = state.items.find(item => Number(item.id) === Number(newItem.id));
 
         if(existingItem){
           //Item already exists
